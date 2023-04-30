@@ -1,4 +1,4 @@
-far2m supports 2 scripting languages: **Lua** and **MoonScript**.<br>
+far2m supports 2 scripting languages: **Lua 5.1** and **MoonScript**.<br>
 MoonScript is optional but if it is needed it should be installed as described below.
 
 On recent Linuxes it is usually sufficient to do:
