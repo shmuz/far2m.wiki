@@ -14,3 +14,5 @@ cd luarocks-3.9.2
 ./configure --lua-version=5.1 && make && sudo make install
 sudo luarocks install moonscript --lua-version=5.1
 ```
+
+Alternatively, you can use the [MoonScript to Lua](https://moonscript.org/compiler/) online converter.
