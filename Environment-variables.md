@@ -8,3 +8,4 @@ Some environment variables in far2m are named differently from far2l (see the ta
 | FAR2L_STDERR      | FAR2M_STDERR     |
 | FAR2L_STDOUT      | FAR2M_STDOUT     |
 | FAR2L_WSL_NATIVE  | FAR2M_WSL_NATIVE |
+| FARSETTINGS       | FAR2M_SETTINGS   |
